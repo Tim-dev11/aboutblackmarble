@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media (max-width: 768px) {
+            .mainbox{
+                height: 1550px !important;
+            }
+            .inbox1{
+                width: 95% !important;
+                height: 500px !important;
+                background-size: cover !important;
+                background-position: center !important;
+            }
+            .inbox2{
+                width: 95% !important;
+                height: 995px !important;
+            }
+            .inbox2 button{
+                width: 120px !important;
+                height: 38px !important;
+            }
+            .inbox2 h2{
+                font-size: 44px !important;
+            }
+        }
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .mainbox{
+                height: 1350px !important;
+            }
+            .inbox2{
+                height: 1300px !important;
+            }
+            .inbox2 button{
+                width: 120px !important;
+                height: 38px !important;
+            }
+        }
+        button{
+            background: rgb(101, 69, 10);
+            color: white;
+            border: 2px solid white;
+            cursor: pointer;
+            margin-top: 40px;
+            height: 40px;
+            width: 20%;
+            font-size: 18px;
+        }
+        .mainbox{
+            width: 100%;
+            height: 950px;
+            background-color: rgb(10, 17, 40);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding-top: 30px;
+            gap: 40px;
+        }
+        .inbox1{
+            width: 43%;
+            height: 630px;
+            background-color: white;
+            background-image: url(images/bedding15.jpg);
+            background-size: cover;
+            background-position: center;
+            border-radius: 15px;
+        }
+        .inbox2{
+            width: 45%;
+            height: 940px;
+            background-color: transparent;
+            font-size: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: rgb(194, 192, 192);
+        }
+        .inbox2 p, h1, h2, h3{
+            margin: 0px;
+            padding: 0px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="navbar"></div>
+    <div class="mainbox">
+        <div class="inbox1"></div>
+        <div class="inbox2">
+            <p style="font-size: 20px;"><i>6 × 6</i></p><br>
+            <h2 style="font-size: 57px; color: burlywood;"><b>Black Marble Duvet</b></h2>
+            <p style="font-size: 22px;">With bedsheet and pillowcase</p><br>
+            <h2 style="font-size: 35px; color: burlywood;"><b>₦ 28,000</b></h2><br><br>
+            <p style="line-height: 20px;">Redefine sophistication with this striking black marble-inspired duvet set, a masterpiece designed for those who appreciate modern elegance, bold aesthetics, and luxurious comfort. This stunning bedding collection transforms your bedroom into a space that feels refined, contemporary, and effortlessly stylish.</p><br>
+            <p style="line-height: 20px;">The deep midnight-black background immediately commands attention, creating a powerful visual statement that exudes confidence and luxury. Rich, dramatic, and timeless, this dark foundation serves as the perfect backdrop for the intricate marble veining that flows across the duvet like natural stone sculpted by nature itself.</p><br>
+            <p style="line-height: 20px;">Inspired by premium black marble found in luxury hotels and designer interiors, the striking white and silver-toned veins create a captivating contrast that adds depth, texture, and sophistication. Every detail of the pattern has been carefully crafted to mimic the beauty of genuine marble, giving your bed an upscale appearance that instantly elevates the entire room.</p><br>
+            <p style="line-height: 20px;">This isn’t just a duvet—it’s a statement piece.</p><br>
+            <p style="line-height: 20px;">The dramatic marble effect brings an air of exclusivity and modern luxury, making it the perfect choice for homeowners, students, professionals, and interior design enthusiasts who want their bedroom to stand out. Whether paired with minimalist décor, contemporary furniture, metallic accents, or monochrome interiors, this duvet effortlessly becomes the focal point of the room.</p><br>
+            <p style="line-height: 20px;">Imagine walking into your bedroom after a long day and being greeted by a bed that looks straight out of a luxury penthouse suite. The elegant marble design creates a sense of calm sophistication while maintaining a bold, eye-catching presence. It is the perfect blend of comfort and high-end style.</p><br>
+            <a href=https://wa.me/2348035790668?text=Hi%20I%20want%20to%20order%20the%203x6%20Camouflage%20Bedsheet>
+              <button style="width: 20%; border-radius: 30px;" ><b>Order Now</b></button>
+            </a>
+        </div>
+    </div>
+    <script>
+        fetch("test2.html")
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById("navbar").innerHTML = data;
+
+    // Navbar functionality
+    const navbar2 = document.getElementById("navbar2");
+    const menuToggle = document.getElementById("menu-toggle");
+
+    if (menuToggle && navbar2) {
+      menuToggle.addEventListener("click", () => {
+        navbar2.classList.toggle("open");
+      });
+    }
+
+    document.querySelectorAll(".dropdown > a").forEach(link => {
+      link.addEventListener("click", e => {
+        if (window.innerWidth <= 768) {
+          e.preventDefault();
+          e.stopPropagation();
+          link.parentElement.classList.toggle("open");
+        }
+      });
+    });
+  });
+    </script>
+</body>
+</html>
